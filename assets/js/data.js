@@ -1,7 +1,7 @@
 /* بيانات الموقع — عدّل من هنا فقط */
 const SITE = {
-  name: "النخبة موتورز",
-  nameEn: "ELITE MOTORS",
+  name: "رَكْبان موتورز",
+  nameEn: "RAKBAN MOTORS",
   tagline: "معرض سيارات · مدينة ٦ أكتوبر",
   phone: "201063705088",
   phoneText: "0106 370 5088",
